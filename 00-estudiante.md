@@ -1,6 +1,6 @@
 # Datos del estudiante
 
-- **Apellido y nombre:**
-- **Tecnicatura:** (Higiene y Seguridad / Comercio Exterior / Marketing Digital / Seguros / Administración de Empresas)
-- **Cohorte / turno:**
+- **Apellido y nombre: Balbuena Claudia Elizabet 
+- **Tecnicatura: Comercio Exterior
+- **Cohorte / turno: Mañana
 - **Fecha:**
